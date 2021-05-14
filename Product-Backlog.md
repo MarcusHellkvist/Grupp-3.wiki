@@ -54,7 +54,7 @@
 ## Bekräftelse
  - inget
 
-### Övrigt (göttiga over-kill saker)
+# Övrigt (göttiga over-kill saker)
 - Som en användare vill jag kunna logga in/ logga ut så att jag kan se min köphistorik
 - Som en användare vill jag kunna ta bort mitt konto så jag kan bli bortglömd
 - Som en användare vill jag kunna kontakta support ifall någonting blir fel.

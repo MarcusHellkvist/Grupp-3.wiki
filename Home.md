@@ -1,1 +1,3 @@
-Welcome to the Grupp-3 wiki!
+Sprint 1
+
+Spring 2

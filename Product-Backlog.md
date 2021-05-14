@@ -1,3 +1,3 @@
 Sprint 1
 
-Spring 2
+Sprint 2

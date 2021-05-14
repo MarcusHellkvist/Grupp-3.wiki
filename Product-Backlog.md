@@ -4,7 +4,7 @@
 - Som en användare vill jag kunna se produkter snabbt och enkelt så jag vet vad hemsidan erbjuder.
 - Som en användare vill jag kunna söka på produkter så att jag enklare kan hitta en produkt.
 - Som en användare vill jag kunna filtrera produkter så att jag enklare kan hitta en produkt.
-- Som en användare vill jag kunna se kategorier så att jag snabbt kan få en överblick över produkt-utbudet.
+- Som en användare vill jag kunna se kategorier så att jag snabbt kan få en överblick över produktutbudet.
 
 ## Visa produkter
 - Som en användare vill jag kunna se priset på en vara så jag vet vad den kostar.

@@ -1,1 +1,4 @@
-Gruppens Product Backlog ska vara en GitHub Wiki-sida. GitHub:s Wiki-funktionalitet går att nå via fliken “Wiki” inne på en GitHub repository. Wiki-sidan kan vara skriven i Markdown och ska innehålla alla hittills identifierade PBI:er. PBI:er behöver (för detta projekt) inte innehålla en beskrivning, eller kostnads- eller värdesuppskattas, utan det räcker med en uppsättning av user stories eller liknande. Det måste dock framgå vilka user stories som planeras att färdigställas under Sprint 1.
+Sprint 1
+(user stories)
+
+Spring 2

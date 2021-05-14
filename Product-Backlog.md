@@ -34,7 +34,7 @@
 - Som en användare vill jag kunna betala med kort så jag slipper faktura
 - Som en användare vill jag ha fri frakt om jag betalar över ett visst belopp så jag sparar pengar
 - Som en användare vill jag kunna utnyttja rabattkoder för att spara pengar
-
+- Som en användare vill jag kunna betala så att jag får köpt min produkt.
  
 ## Bekräftelse
 - Som en användare vill jag få en orderbekräftelse så att jag får min order bekräftad.

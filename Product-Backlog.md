@@ -1,10 +1,10 @@
 # Sprint 1
 
 ## Besöka hemsidan (generellt)
-Som en användare vill jag kunna söka på produkter så att jag enklare kan hitta en produkt.
-Som en användare vill jag kunna filtrera produkter så att jag enklare kan hitta en produkt.
-Som en användare vill jag kunna se bra deals så att jag kan spara pengar
-Som en användare vill jag kunna se nyinkommet så att jag ser säsongens produkter.
+- Som en användare vill jag kunna söka på produkter så att jag enklare kan hitta en produkt.
+- Som en användare vill jag kunna filtrera produkter så att jag enklare kan hitta en produkt.
+- Som en användare vill jag kunna se bra deals så att jag kan spara pengar
+- Som en användare vill jag kunna se nyinkommet så att jag ser säsongens produkter.
 
  
 ## Visa produkter

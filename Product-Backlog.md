@@ -22,26 +22,27 @@
  
 ## Bekräftelse
 - Som en användare vill jag få en orderbekräftelse så att jag får min order bekräftad.
- 
 
 
+# Sprint 2 - Mål: implementera backend
 
+## Backend
+- Som en användare vill jag kunna logga in/ logga ut så att jag kan se min profil
+- Som en användare vill jag kunna ta bort mitt konto så jag kan bli bortglömd
+- Som en utvecklare vill jag kunna koppla ihop alla böcker med en databas
+- Som en användare vill jag ha en digital kundvagn som finns kvar trots att jag stänger av min webbläsare så att jag kan spara tid.
 
-
-
-
-# Sprint 2
 ## Besöka hemsidan (generellt)
 - Som en användare vill jag kunna se bra deals så att jag kan spara pengar
-- Som en användare vill jag kunna se nyinkommet så att jag ser säsongens produkter.
+- Som en användare vill jag kunna se nyinkommet så att jag ser säsongens böcker.
+- Som en användare vill jag kunna se trending så att jag ser säsongens populära böcker.
 
 ## Visa produkter
 - Som en användare vill jag kunna se betyg på produkten så jag vet om den är bra eller inte
 - Som en användare vill jag kunna se reviews så jag kan göra ett mer informerat köp
 
 ## Lägga till i varukorg
-- Som en användare vill jag kunna jämföra produkter så att jag snabbt kan få en överblick mellan dem.
-- Som en användare vill jag kunna se relaterade produkter så att jag kan hitta saker som jag finner intressant
+- Som en användare vill jag kunna se relaterade böcker så att jag kan hitta saker som jag finner intressant
 - Som en användare vill jag kunna ha en önskelista för framtida köp så att jag slipper leta upp produkterna en gång till.
 - Som en användare vill jag kunna beställa present så att kan jag skicka det till någon vän eller släkt
 
@@ -52,7 +53,7 @@
 - Som en användare vill jag kunna utnyttja rabattkoder för att spara pengar
 
 ## Bekräftelse
- - inget
+ - Som en användare vill jag en tydlig och enkel orderbekräftelse på min mejl så jag kan se mina köp.
 
 # Övrigt (göttiga over-kill saker)
 - Som en användare vill jag kunna logga in/ logga ut så att jag kan se min köphistorik
